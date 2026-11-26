@@ -8,7 +8,7 @@ Software developer building practical, reliable apps. I like small, finished, we
 A money app for everyday use: currency conversion with a calculator keypad, rate charts, crypto and metals rates (gold and silver by ounce, gram and karat), and a cash counter by banknote denomination.
 
 - **Android:** native app in Kotlin, released as APK, with unit tests
-- **Web:** JavaScript app on GitHub Pages, [try it live](https://lamahuissn-web.github.io/currency-app/)
+- **Web:** JavaScript app on GitHub Pages, [try it live](https://kira-l-codes.github.io/currency-app/)
 - **Quality:** written behavior contract (`docs/CONTRACT.md`) so web and Android stay in sync, plus CI that runs the tests on every change to `main`
 
 ## Tech
