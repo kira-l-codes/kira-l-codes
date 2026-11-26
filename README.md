@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Kira 👋
 
-<!--
-**kira-l-codes/kira-l-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer focused on building practical, reliable apps with clean code and AI-assisted workflows.
 
-Here are some ideas to get you started:
+## What I'm working on
+- **currency-app**: a currency conversion app, being stabilized into a clean, usable version
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## How I work
+- One stable `main` branch, no long-lived side branches
+- Small, finished steps over endless improvements
+- Simple designs that are easy to maintain
+
+## Tools I use
+![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)
+![Markdown](https://img.shields.io/badge/-Markdown-000000?logo=markdown&logoColor=white)
+![Notion](https://img.shields.io/badge/-Notion-000000?logo=notion&logoColor=white)
+
+## Contact
+Open an issue or reach me through GitHub.
