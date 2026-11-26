@@ -4,7 +4,7 @@ Software developer building practical, reliable apps. I like small, finished, we
 
 ## Featured project
 
-### [currency-app](https://github.com/lamahuissn-web/currency-app)
+### [currency-app](https://github.com/kira-l-codes/currency-app)
 A money app for everyday use: currency conversion with a calculator keypad, rate charts, crypto and metals rates (gold and silver by ounce, gram and karat), and a cash counter by banknote denomination.
 
 - **Android:** native app in Kotlin, released as APK, with unit tests
